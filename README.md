@@ -5,7 +5,7 @@
 
 For a Windows development build, open an x64 Developer PowerShell with [Zed's Windows build dependencies](https://zed.dev/docs/development/windows).
 
-    cargo build --locked -p zed -p cli
+    cargo build --locked -j 2 -p zed -p cli
     & .\target\debug\zedicebear.exe <UnityProjectPath>
 
 Install the [Unity Zed IDE package](https://github.com/Doneref-Studios/Unity-Zed-IDE) in the Unity project.
