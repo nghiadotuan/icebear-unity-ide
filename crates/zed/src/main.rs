@@ -366,7 +366,8 @@ fn main() {
     let (open_listener, mut open_rx) = OpenListener::new();
 
     let failed_single_instance_check = if *zed_env_vars::ZED_STATELESS
-        || (!cfg!(target_os = "windows") && *release_channel::RELEASE_CHANNEL == ReleaseChannel::Dev)
+        || (!cfg!(target_os = "windows")
+            && *release_channel::RELEASE_CHANNEL == ReleaseChannel::Dev)
     {
         false
     } else {
