@@ -1,3 +1,19 @@
+> [!IMPORTANT]
+> Remove this line to confirm you've reviewed this PR before submitting.
+
+## Icebear Unity IDE
+
+For a Windows development build, open an x64 Developer PowerShell with [Zed's Windows build dependencies](https://zed.dev/docs/development/windows).
+
+    cargo build --locked -p zed -p cli
+    & .\target\debug\zedicebear.exe <UnityProjectPath>
+
+Install the [Unity Zed IDE package](https://github.com/Doneref-Studios/Unity-Zed-IDE) in the Unity project.
+In Unity, browse to target\debug\zedicebear.exe under **Edit → Preferences → External Tools → External Script Editor** and regenerate project files.
+The C# extension installs on first launch. Open the whole Unity project so Roslyn can load its generated solution.
+
+The upstream Windows installer needs an Icebear application name, icon, and installer identity before packaging this fork.
+
 # Zed
 
 [![Zed](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zed-industries/zed/main/assets/badge/v0.json)](https://zed.dev)

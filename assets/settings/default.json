@@ -2417,6 +2417,7 @@
   // If you don't want any of these extensions, add this field to your settings
   // and change the value to `false`.
   "auto_install_extensions": {
+    "csharp": true,
     "html": true,
   },
   // Whether to suggest installing extensions based on the files you open.
